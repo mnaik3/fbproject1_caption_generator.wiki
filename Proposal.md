@@ -16,3 +16,5 @@ Now, this analysis will display the objects present in the image. For example, i
 
 This is a mockup interface of our application. Application will simply detect objects from image like from above image People, Park, Trees etc are detected and we will insert these detected objects into manual template to generate suitable caption. We are hoping to get a desired output as above from our application.
 
+
+
