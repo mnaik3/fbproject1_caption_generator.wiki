@@ -1,4 +1,4 @@
-## **Caption Generator**
+## ** Facebook Image Caption Generator**
 
 ## **Project Description:**
 
